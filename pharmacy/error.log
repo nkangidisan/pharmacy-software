@@ -1,0 +1,153 @@
+[04-Aug-2020 08:43:33 Asia/Calcutta] PHP Notice:  Undefined index: discounttype in C:\xampp\htdocs\drugstore\app\http\models\Medicine.php on line 185
+[04-Aug-2020 08:43:33 Asia/Calcutta] PHP Notice:  Undefined index: discount in C:\xampp\htdocs\drugstore\app\http\models\Medicine.php on line 185
+[04-Aug-2020 12:14:27 Asia/Calcutta] PHP Notice:  Undefined index: discounttype in C:\xampp\htdocs\drugstore\app\http\models\Medicine.php on line 253
+[04-Aug-2020 12:14:27 Asia/Calcutta] PHP Notice:  Undefined index: discount in C:\xampp\htdocs\drugstore\app\http\models\Medicine.php on line 253
+[04-Aug-2020 12:22:37 Asia/Calcutta] PHP Notice:  Undefined index: discounttype in C:\xampp\htdocs\drugstore\app\http\models\Medicine.php on line 263
+[04-Aug-2020 12:22:37 Asia/Calcutta] PHP Notice:  Undefined index: discount in C:\xampp\htdocs\drugstore\app\http\models\Medicine.php on line 263
+[04-Aug-2020 12:22:37 Asia/Calcutta] PHP Notice:  Undefined index: discountvalue in C:\xampp\htdocs\drugstore\app\http\models\Medicine.php on line 263
+[04-Aug-2020 12:23:08 Asia/Calcutta] PHP Notice:  Undefined index: discounttype in C:\xampp\htdocs\drugstore\app\http\models\Medicine.php on line 263
+[04-Aug-2020 12:23:08 Asia/Calcutta] PHP Notice:  Undefined index: discount in C:\xampp\htdocs\drugstore\app\http\models\Medicine.php on line 263
+[04-Aug-2020 12:23:08 Asia/Calcutta] PHP Notice:  Undefined index: discountvalue in C:\xampp\htdocs\drugstore\app\http\models\Medicine.php on line 263
+[04-Aug-2020 12:23:18 Asia/Calcutta] PHP Notice:  Undefined index: discounttype in C:\xampp\htdocs\drugstore\app\http\models\Medicine.php on line 264
+[04-Aug-2020 12:23:18 Asia/Calcutta] PHP Notice:  Undefined index: discount in C:\xampp\htdocs\drugstore\app\http\models\Medicine.php on line 264
+[04-Aug-2020 12:23:18 Asia/Calcutta] PHP Notice:  Undefined index: discountvalue in C:\xampp\htdocs\drugstore\app\http\models\Medicine.php on line 264
+[04-Aug-2020 12:24:17 Asia/Calcutta] PHP Notice:  Undefined index: discounttype in C:\xampp\htdocs\drugstore\app\http\models\Medicine.php on line 265
+[04-Aug-2020 12:24:17 Asia/Calcutta] PHP Notice:  Undefined index: discount in C:\xampp\htdocs\drugstore\app\http\models\Medicine.php on line 265
+[04-Aug-2020 12:24:17 Asia/Calcutta] PHP Notice:  Undefined index: discountvalue in C:\xampp\htdocs\drugstore\app\http\models\Medicine.php on line 265
+[04-Aug-2020 12:32:13 Asia/Calcutta] PHP Notice:  Trying to get property 'num_rows' of non-object in C:\xampp\htdocs\drugstore\app\http\models\Medicine.php on line 274
+[27-Jun-2025 13:42:43 UTC] PHP Warning:  require_once(/home/softwarestore22/public_html/pharmacy/builder/core/controller.php): Failed to open stream: No such file or directory in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php on line 55
+[27-Jun-2025 13:42:43 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/softwarestore22/public_html/pharmacy/builder/core/controller.php' (include_path='.;C:\php\pear') in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php:55
+Stack trace:
+#0 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\index.php(35): require_once()
+#1 {main}
+  thrown in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php on line 55
+[27-Jun-2025 13:42:43 UTC] PHP Warning:  require_once(/home/softwarestore22/public_html/pharmacy/builder/core/controller.php): Failed to open stream: No such file or directory in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php on line 55
+[27-Jun-2025 13:42:43 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/softwarestore22/public_html/pharmacy/builder/core/controller.php' (include_path='.;C:\php\pear') in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php:55
+Stack trace:
+#0 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\index.php(35): require_once()
+#1 {main}
+  thrown in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php on line 55
+[27-Jun-2025 13:49:21 UTC] PHP Warning:  require_once(/home/softwarestore22/public_html/pharmacy/builder/core/controller.php): Failed to open stream: No such file or directory in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php on line 55
+[27-Jun-2025 13:49:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/softwarestore22/public_html/pharmacy/builder/core/controller.php' (include_path='.;C:\php\pear') in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php:55
+Stack trace:
+#0 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\index.php(35): require_once()
+#1 {main}
+  thrown in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php on line 55
+[27-Jun-2025 13:49:21 UTC] PHP Warning:  require_once(/home/softwarestore22/public_html/pharmacy/builder/core/controller.php): Failed to open stream: No such file or directory in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php on line 55
+[27-Jun-2025 13:49:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/softwarestore22/public_html/pharmacy/builder/core/controller.php' (include_path='.;C:\php\pear') in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php:55
+Stack trace:
+#0 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\index.php(35): require_once()
+#1 {main}
+  thrown in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php on line 55
+[27-Jun-2025 13:52:08 UTC] PHP Warning:  require_once(/home/softwarestore22/public_html/pharmacy/builder/core/controller.php): Failed to open stream: No such file or directory in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php on line 55
+[27-Jun-2025 13:52:08 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/softwarestore22/public_html/pharmacy/builder/core/controller.php' (include_path='.;C:\php\pear') in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php:55
+Stack trace:
+#0 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\index.php(35): require_once()
+#1 {main}
+  thrown in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php on line 55
+[27-Jun-2025 13:52:08 UTC] PHP Warning:  require_once(/home/softwarestore22/public_html/pharmacy/builder/core/controller.php): Failed to open stream: No such file or directory in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php on line 55
+[27-Jun-2025 13:52:08 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/softwarestore22/public_html/pharmacy/builder/core/controller.php' (include_path='.;C:\php\pear') in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php:55
+Stack trace:
+#0 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\index.php(35): require_once()
+#1 {main}
+  thrown in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php on line 55
+[27-Jun-2025 13:57:10 UTC] PHP Fatal error:  Uncaught Error: Class "mysqli" not found in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php:16
+Stack trace:
+#0 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\bootstrap.php(11): Database->__construct('localhost', 'software_pharma...', 'gM5vxSx6Qx}G', 'software_pharma...')
+#1 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php(63): require_once('C:\\Users\\lloyd\\...')
+#2 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\index.php(37): launch()
+#3 {main}
+  thrown in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php on line 16
+[27-Jun-2025 13:57:10 UTC] PHP Fatal error:  Uncaught Error: Class "mysqli" not found in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php:16
+Stack trace:
+#0 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\bootstrap.php(11): Database->__construct('localhost', 'software_pharma...', 'gM5vxSx6Qx}G', 'software_pharma...')
+#1 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php(63): require_once('C:\\Users\\lloyd\\...')
+#2 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\index.php(37): launch()
+#3 {main}
+  thrown in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php on line 16
+[27-Jun-2025 14:08:59 UTC] PHP Fatal error:  Uncaught Error: Class "mysqli" not found in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php:16
+Stack trace:
+#0 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\bootstrap.php(11): Database->__construct('localhost', 'software_pharma...', 'gM5vxSx6Qx}G', 'software_pharma...')
+#1 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php(63): require_once('C:\\Users\\lloyd\\...')
+#2 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\index.php(37): launch()
+#3 {main}
+  thrown in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php on line 16
+[27-Jun-2025 14:09:00 UTC] PHP Fatal error:  Uncaught Error: Class "mysqli" not found in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php:16
+Stack trace:
+#0 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\bootstrap.php(11): Database->__construct('localhost', 'software_pharma...', 'gM5vxSx6Qx}G', 'software_pharma...')
+#1 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php(63): require_once('C:\\Users\\lloyd\\...')
+#2 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\index.php(37): launch()
+#3 {main}
+  thrown in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php on line 16
+[28-Jun-2025 10:05:41 UTC] PHP Fatal error:  Uncaught Error: Class "mysqli" not found in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php:16
+Stack trace:
+#0 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\bootstrap.php(11): Database->__construct('localhost', 'software_pharma...', 'gM5vxSx6Qx}G', 'software_pharma...')
+#1 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php(63): require_once('C:\\Users\\lloyd\\...')
+#2 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\index.php(37): launch()
+#3 {main}
+  thrown in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php on line 16
+[28-Jun-2025 10:05:41 UTC] PHP Fatal error:  Uncaught Error: Class "mysqli" not found in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php:16
+Stack trace:
+#0 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\bootstrap.php(11): Database->__construct('localhost', 'software_pharma...', 'gM5vxSx6Qx}G', 'software_pharma...')
+#1 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php(63): require_once('C:\\Users\\lloyd\\...')
+#2 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\index.php(37): launch()
+#3 {main}
+  thrown in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php on line 16
+[28-Jun-2025 10:05:54 UTC] PHP Fatal error:  Uncaught Error: Class "mysqli" not found in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php:16
+Stack trace:
+#0 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\bootstrap.php(11): Database->__construct('localhost', 'software_pharma...', 'gM5vxSx6Qx}G', 'software_pharma...')
+#1 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php(63): require_once('C:\\Users\\lloyd\\...')
+#2 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\index.php(37): launch()
+#3 {main}
+  thrown in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php on line 16
+[28-Jun-2025 10:15:17 UTC] PHP Fatal error:  Uncaught Error: Class "mysqli" not found in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php:16
+Stack trace:
+#0 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\bootstrap.php(11): Database->__construct('localhost', 'software_pharma...', 'gM5vxSx6Qx}G', 'software_pharma...')
+#1 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php(63): require_once('C:\\Users\\lloyd\\...')
+#2 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\index.php(37): launch()
+#3 {main}
+  thrown in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php on line 16
+[28-Jun-2025 10:15:17 UTC] PHP Fatal error:  Uncaught Error: Class "mysqli" not found in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php:16
+Stack trace:
+#0 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\bootstrap.php(11): Database->__construct('localhost', 'software_pharma...', 'gM5vxSx6Qx}G', 'software_pharma...')
+#1 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php(63): require_once('C:\\Users\\lloyd\\...')
+#2 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\index.php(37): launch()
+#3 {main}
+  thrown in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php on line 16
+[28-Jun-2025 10:31:16 UTC] PHP Fatal error:  Uncaught Error: Class "mysqli" not found in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php:16
+Stack trace:
+#0 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\bootstrap.php(11): Database->__construct('localhost', 'software_pharma...', 'gM5vxSx6Qx}G', 'software_pharma...')
+#1 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php(63): require_once('C:\\Users\\lloyd\\...')
+#2 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\index.php(37): launch()
+#3 {main}
+  thrown in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php on line 16
+[28-Jun-2025 10:31:17 UTC] PHP Fatal error:  Uncaught Error: Class "mysqli" not found in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php:16
+Stack trace:
+#0 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\bootstrap.php(11): Database->__construct('localhost', 'software_pharma...', 'gM5vxSx6Qx}G', 'software_pharma...')
+#1 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php(63): require_once('C:\\Users\\lloyd\\...')
+#2 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\index.php(37): launch()
+#3 {main}
+  thrown in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php on line 16
+[28-Jun-2025 10:38:59 UTC] PHP Fatal error:  Uncaught Error: Class "mysqli" not found in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php:16
+Stack trace:
+#0 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\bootstrap.php(11): Database->__construct('localhost', 'software_pharma...', 'gM5vxSx6Qx}G', 'software_pharma...')
+#1 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php(63): require_once('C:\\Users\\lloyd\\...')
+#2 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\index.php(37): launch()
+#3 {main}
+  thrown in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php on line 16
+[28-Jun-2025 12:19:44 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php:16
+Stack trace:
+#0 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php(16): mysqli->__construct('localhost', 'software_pharma...', Object(SensitiveParameterValue), 'software_pharma...')
+#1 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\bootstrap.php(11): Database->__construct('localhost', 'software_pharma...', 'gM5vxSx6Qx}G', 'software_pharma...')
+#2 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php(63): require_once('C:\\Users\\lloyd\\...')
+#3 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\index.php(37): launch()
+#4 {main}
+  thrown in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php on line 16
+[28-Jun-2025 12:19:48 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php:16
+Stack trace:
+#0 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php(16): mysqli->__construct('localhost', 'software_pharma...', Object(SensitiveParameterValue), 'software_pharma...')
+#1 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\bootstrap.php(11): Database->__construct('localhost', 'software_pharma...', 'gM5vxSx6Qx}G', 'software_pharma...')
+#2 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\startup.php(63): require_once('C:\\Users\\lloyd\\...')
+#3 C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\index.php(37): launch()
+#4 {main}
+  thrown in C:\Users\lloyd\OneDrive\Desktop\pharmacy\pharmacy\builder\library\database.php on line 16
